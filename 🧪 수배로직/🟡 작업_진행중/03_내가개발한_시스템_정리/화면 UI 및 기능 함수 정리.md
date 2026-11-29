@@ -10,6 +10,8 @@
 최초설계완료조회
 ```
 조회화면: track/findModifyBom
+
+최초설계완료호기의 BOM 조회 : ProductCommonUtil.getInitialDesignBom
 ```
 
 공사정보추출

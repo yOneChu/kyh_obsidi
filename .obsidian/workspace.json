@@ -41,12 +41,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "🧪 수배로직/🟡 작업_진행중/07_JQPR 정리/0908-정리.md",
+                "file": "🧪 수배로직/수배-PID/B181A - CWT FRAME.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "0908-정리"
+              "title": "B181A - CWT FRAME"
             }
           },
           {
@@ -55,25 +55,30 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "🧪 수배로직/수배-PID/B182E05 - SUPPORT ANGLE.md",
+                "file": "🧪 수배로직/수배-PID/B120B03 - BALANCE WEIGHT/EL_PB120B03 - 로직 분석.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "B182E05 - SUPPORT ANGLE"
+              "title": "EL_PB120B03 - 로직 분석"
             }
           },
           {
             "id": "1f3a234e0252e805",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "🧪 수배로직/수배-PID/B121A02 - SAFETY GUARD/용도 - SAFETY GUARD.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "용도 - SAFETY GUARD"
             }
           }
-        ]
+        ],
+        "currentTab": 4
       }
     ],
     "direction": "vertical"
@@ -107,7 +112,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "SAFETY GUA",
+                "query": "SAFETY GUARD",
                 "matchingCase": true,
                 "explainSearch": false,
                 "collapseAll": true,
@@ -199,7 +204,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "🧪 수배로직/수배-PID/B121A02 - SAFETY GUARD/AA_FRAME의 용도.md",
+                "file": "🧪 수배로직/수배-PID/B121A02 - SAFETY GUARD/용도 - SAFETY GUARD.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -237,34 +242,40 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "1d1386bb0c0cdae1",
+  "active": "1f3a234e0252e805",
   "lastOpenFiles": [
-    "🧪 수배로직/수배-PID/B121A02 - SAFETY GUARD/EL_PB121A02 - SAFETY GUARD.md",
+    "image/Pasted image 20261129145045.png",
+    "image/Pasted image 20261129145028.png",
+    "image/Pasted image 20261129144934.png",
     "🧪 수배로직/수배-PID/B121A02 - SAFETY GUARD/AA_FRAME의 용도.md",
+    "🧪 수배로직/수배-PID/B121A02 - SAFETY GUARD/CAL_SAFETY_GUARD_TYPE.md",
+    "🧪 수배로직/수배-PID/B121A02 - SAFETY GUARD/EL_PB121A02 - SAFETY GUARD.md",
     "🧪 수배로직/수배-PID/B121A02 - SAFETY GUARD/용도 - SAFETY GUARD.md",
+    "🧪 수배로직/수배-PID/B120B03 - BALANCE WEIGHT/EL_PB120B03 - 로직 분석.md",
+    "image/EL_PB120B03_분석보고서.html",
+    "🧪 수배로직/수배-PID/B120B03 - BALANCE WEIGHT/EL_PB120B03 - BALANCE WEIGHT.md",
+    "🧪 수배로직/수배-PID/B181A - CWT FRAME.md",
+    "🧪 수배로직/수배-PID/B182E05 - SUPPORT ANGLE.md",
+    "🧪 수배로직/수배-PID/A103C - ISOLATION_PAD/EL_PA103C - ISOLATION PAD.md",
+    "기계공학_엘베/동기 인수인계.md",
+    "기계공학_엘베/승강장/재료분리대.md",
+    "image/Pasted image 20261128091121.png",
+    "image/Pasted image 20261128091105.png",
+    "기계공학_엘베/CAR/CAR TOP BOX.md",
+    "기계공학_엘베/승강장",
+    "🧪 수배로직/수배-PID/BUFFER/런 바이(RUN BY) 기준.md",
+    "🧪 수배로직/🟡 작업_진행중/07_JQPR 정리/0908-정리.md",
+    "🧪 수배로직/🟡 작업_진행중/07_JQPR 정리/0811 - 회의 정리.md",
+    "🧪 수배로직/🟡 작업_진행중/메일 경력(인사팀 발송).md",
+    "🧪 수배로직/🟡 작업_진행중/면담.md",
+    "🧪 수배로직/🟡 작업_진행중/03_내가개발한_시스템_정리/화면 UI 및 기능 함수 정리.md",
     "🧪 수배로직/수배-PID/정합성검증/CAL_SHUTDOWN_DAY.md",
     "🧪 수배로직/🟡 작업_진행중/05_직무_COP/2026-BOM이상감지/08. 발표 대본.md",
-    "🧪 수배로직/수배-PID/B182E05 - SUPPORT ANGLE.md",
-    "🧪 수배로직/🟡 작업_진행중/07_JQPR 정리/0908-정리.md",
-    "🧪 수배로직/🟡 작업_진행중/03_내가개발한_시스템_정리/화면 UI LINK 정리.md",
     "🧪 수배로직/🟡 작업_진행중/03_내가개발한_시스템_정리/문의 건.md",
     "🧪 수배로직/🟡 작업_진행중/08_기타_이슈/카 듀티.md",
     "🧪 수배로직/🟡 작업_진행중/09_로직업무/신규 블럭 추가 시 업무.md",
     "🧪 수배로직/🟡 작업_진행중/09_로직업무/과제 업무 절차.md",
     "🧪 수배로직/🟡 작업_진행중/11_이클립스_사용법/01. 다른 브런치와 코드 비교하는 방법.md",
-    "🧪 수배로직/🟡 작업_진행중/면담.md",
-    "🧪 수배로직/🟡 작업_진행중/박코치.md",
-    "🧪 수배로직/💻 개발/PLM 함수 정리(VAULT).md",
-    "🧪 수배로직/💻 개발/BOM 이력관리.md",
-    "🧪 수배로직/💻 개발/로직에디터 변환.md",
-    "🧪 수배로직/🟡 작업_진행중/06_PLM_DB_API_명세서/비표준사양 DB 정의서.md",
-    "🧪 수배로직/🟡 작업_진행중/06_PLM_DB_API_명세서/서버 부하 방지 프롬프트.md",
-    "🧪 수배로직/🟡 작업_진행중/06_PLM_DB_API_명세서/영업사양 DB 정의서.md",
-    "🧪 수배로직/🟡 작업_진행중/06_PLM_DB_API_명세서/AI-DB 연계 사용 기준 메일 (중요).md",
-    "🧪 수배로직/🟡 작업_진행중/06_PLM_DB_API_명세서/PID DB 정의서.md",
-    "🧪 수배로직/🟡 작업_진행중/06_PLM_DB_API_명세서/API-정의서.md",
-    "🧪 수배로직/옵시디언 작동법.md",
-    "🧪 수배로직/🟡 작업_진행중/IT_관련_개발건/공사현장추출.md",
     "image/ETS_정의.html",
     "image/Pasted image 20261123164631.png",
     "image/Pasted image 20261123164616.png",
@@ -277,13 +288,7 @@
     "image/3상 유도전동기 1.html",
     "image/3상 유도전동기.html",
     "image/Pasted image 20261122204320.png",
-    "image/Pasted image 20261122204219.png",
     "image/elevator_rope_overbalance_study.html",
-    "image/Pasted image 20261120132952.png",
-    "🧪 수배로직/🟡 작업_진행중/09_로직업무",
-    "image/Pasted image 20261113144937.png",
-    "image/Pasted image 20261109114417.png",
-    "🧪 수배로직/🟡 작업_진행중/11_이클립스_사용법",
-    "기계공학_엘베/엘베 설치 사진"
+    "🧪 수배로직/🟡 작업_진행중/09_로직업무"
   ]
 }
