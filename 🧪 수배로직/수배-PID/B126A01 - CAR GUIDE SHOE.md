@@ -4,6 +4,7 @@
 ---
 
 
+- CAL_EL_ECGSH 는 어떤 RGS를 사용할지 계산하는 로직
 
 
 로직의 `CAR_SHOE_HOLESIZE1, CAR_SHOE_HOLESIZE2` 는 `CAR GUIDE SHOE`가 `GUIDE SHOE ADAPTOR`와 취부되는 홀 간격 맞추기 위한 변수이다.
