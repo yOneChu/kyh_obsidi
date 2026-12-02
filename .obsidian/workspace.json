@@ -69,12 +69,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "🧪 수배로직/수배-PID/B182A01 - GUIDE RAIL/B182A01-GUIDE RAIL.md",
+                "file": "🧪 수배로직/🟡 작업_진행중/01_로직업무/2027. DX Job Description.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "B182A01-GUIDE RAIL"
+              "title": "2027. DX Job Description"
             }
           }
         ],
@@ -204,7 +204,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "🧪 수배로직/수배-PID/B182A01 - GUIDE RAIL/B182A01-GUIDE RAIL.md",
+                "file": "🧪 수배로직/🟡 작업_진행중/01_로직업무/2027. DX Job Description.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -244,10 +244,18 @@
   },
   "active": "8d7ff9f60f59d2e0",
   "lastOpenFiles": [
+    "🧪 수배로직/🟡 작업_진행중/01_로직업무/(2026.12.01) 차세대고속 MRL 180mpm.md",
+    "🧪 수배로직/🟡 작업_진행중/01_로직업무/2027. DX Job Description.md",
+    "🧪 수배로직/🟡 작업_진행중/02_AI_안티그래비티_업무_도입/플러그인.md",
+    "🧪 수배로직/🟡 작업_진행중/02_AI_안티그래비티_업무_도입/[MAIL] BOM 검증-로직 작성 검증 명세 중앙화 안내.md",
+    "🧪 수배로직/🟡 작업_진행중/02_AI_안티그래비티_업무_도입/AI 도입 PT 대본.md",
+    "🧪 수배로직/수배-PID/B124B - CWT SUSPEN SHEAVE/EL_PB124B.md",
+    "CAL_NEX_PLANB_ECSL.md",
+    "🧪 수배로직/수배-PID/B182A01 - GUIDE RAIL/B182A01-GUIDE RAIL.md",
+    "🧪 수배로직/수배-PID/CAL-로직/CAL_B182A01_RAIL.md",
     "🧪 수배로직/수배-PID/B182A01 - GUIDE RAIL/GUIDE RAIL 특이사항.md",
     "🧪 수배로직/수배-PID/B120B03 - BALANCE WEIGHT/EL_PB120B03 - 로직 분석.md",
     "🧪 수배로직/🟡 작업_진행중/엘베_업무지식/CRM 관련 정보.md",
-    "🧪 수배로직/수배-PID/B182A01 - GUIDE RAIL/B182A01-GUIDE RAIL.md",
     "🧪 수배로직/수배-PID/CAL-로직/CAL_ETS_SPD1.md",
     "기계공학_엘베/용어/ETS (Emergency Terminal Stopping device).md",
     "🧪 수배로직/수배-PID/B121B - TOP BEAM/EL_PB121B - TOP BEAM.md",
@@ -263,18 +271,10 @@
     "🧪 수배로직/수배-PID/B182E01 - RAIL BRACKET/EL_PB182E01 - RAIL BRACKET.md",
     "🧪 수배로직/수배-PID/B182E01 - RAIL BRACKET/RAIL BRACKET 이미지.md",
     "🧪 수배로직/수배-PID/레이아웃 참조.md",
-    "🧪 수배로직/수배-PID/B186A04 - ROPE FIXING.md",
-    "🧪 수배로직/수배-PID/B121A02 - SAFETY GUARD/용도 - SAFETY GUARD.md",
     "image/Pasted image 20261129145045.png",
     "image/Pasted image 20261129145028.png",
     "image/Pasted image 20261129144934.png",
-    "🧪 수배로직/수배-PID/B121A02 - SAFETY GUARD/CAL_SAFETY_GUARD_TYPE.md",
-    "🧪 수배로직/수배-PID/B121A02 - SAFETY GUARD/EL_PB121A02 - SAFETY GUARD.md",
     "image/EL_PB120B03_분석보고서.html",
-    "🧪 수배로직/수배-PID/B120B03 - BALANCE WEIGHT/EL_PB120B03 - BALANCE WEIGHT.md",
-    "🧪 수배로직/수배-PID/B181A - CWT FRAME.md",
-    "🧪 수배로직/수배-PID/B182E05 - SUPPORT ANGLE.md",
-    "🧪 수배로직/수배-PID/A103C - ISOLATION_PAD/EL_PA103C - ISOLATION PAD.md",
     "image/Pasted image 20261128091121.png",
     "image/Pasted image 20261128091105.png",
     "기계공학_엘베/승강장",
