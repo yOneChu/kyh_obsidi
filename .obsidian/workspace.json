@@ -22,31 +22,17 @@
             }
           },
           {
-            "id": "99b5888383db0354",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "🧪 수배로직/🟡 작업_진행중/05_직무_COP/2026-BOM이상감지/08. 발표 대본.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "08. 발표 대본"
-            }
-          },
-          {
             "id": "95c47d1a8c6d6c21",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "🧪 수배로직/수배-PID/B120B03 - BALANCE WEIGHT/EL_PB120B03 - 로직 분석.md",
+                "file": "🧪 수배로직/수배-PID/A103C - ISOLATION_PAD/EL_PA103C - ISOLATION PAD.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "EL_PB120B03 - 로직 분석"
+              "title": "EL_PA103C - ISOLATION PAD"
             }
           },
           {
@@ -55,12 +41,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "🧪 수배로직/🟡 작업_진행중/엘베_업무지식/CRM 관련 정보.md",
+                "file": "🧪 수배로직/수배-PID/B182A01 - GUIDE RAIL/GUIDE RAIL 특이사항.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "CRM 관련 정보"
+              "title": "GUIDE RAIL 특이사항"
             }
           },
           {
@@ -69,12 +55,26 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "🧪 수배로직/🟡 작업_진행중/01_로직업무/2027. DX Job Description.md",
+                "file": "🧪 수배로직/수배-PID/B182A01 - GUIDE RAIL/B182A01-GUIDE RAIL.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "2027. DX Job Description"
+              "title": "B182A01-GUIDE RAIL"
+            }
+          },
+          {
+            "id": "cefe4bde34dc73f7",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "🧪 수배로직/🟡 작업_진행중/01_로직업무/과제 업무 절차.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "과제 업무 절차"
             }
           }
         ],
@@ -112,7 +112,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "GUIDE RAIL",
+                "query": "103C",
                 "matchingCase": true,
                 "explainSearch": false,
                 "collapseAll": true,
@@ -204,7 +204,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "🧪 수배로직/🟡 작업_진행중/01_로직업무/2027. DX Job Description.md",
+                "file": "🧪 수배로직/🟡 작업_진행중/01_로직업무/과제 업무 절차.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -242,35 +242,36 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "8d7ff9f60f59d2e0",
+  "active": "cefe4bde34dc73f7",
   "lastOpenFiles": [
+    "🧪 수배로직/수배-PID/B182A01 - GUIDE RAIL/B182A01-GUIDE RAIL.md",
+    "🧪 수배로직/수배-PID/B182A01 - GUIDE RAIL/GUIDE RAIL 특이사항.md",
+    "🧪 수배로직/수배-PID/A103C - ISOLATION_PAD/EL_PA103C - ISOLATION PAD.md",
+    "image/Pasted image 20261203133454.png",
+    "🧪 수배로직/🟡 작업_진행중/01_로직업무/ITSR 요청할 건 정리.md",
     "🧪 수배로직/🟡 작업_진행중/01_로직업무/(2026.12.01) 차세대고속 MRL 180mpm.md",
+    "🧪 수배로직/💻 개발/로직에디터 변환.md",
+    "🧪 수배로직/🟡 작업_진행중/03_내가개발한_시스템_정리/AI - 04773.md",
+    "🧪 수배로직/🟡 작업_진행중/03_내가개발한_시스템_정리/화면 UI 및 기능 함수 정리.md",
+    "🧪 수배로직/🟡 작업_진행중/03_내가개발한_시스템_정리/문의 건.md",
+    "🧪 수배로직/수배-PID/B120B03 - BALANCE WEIGHT/EL_PB120B03 - 로직 분석.md",
+    "🧪 수배로직/🟡 작업_진행중/05_직무_COP/2026-BOM이상감지/08. 발표 대본.md",
+    "🧪 수배로직/수배-PID/B121A02 - SAFETY GUARD/AA_FRAME의 용도.md",
+    "기계공학_엘베/CAR/RAIL LINEAR (레일 라이너).md",
+    "🧪 수배로직/🟡 작업_진행중/엘베_업무지식/CRM 관련 정보.md",
     "🧪 수배로직/🟡 작업_진행중/01_로직업무/2027. DX Job Description.md",
     "🧪 수배로직/🟡 작업_진행중/02_AI_안티그래비티_업무_도입/플러그인.md",
     "🧪 수배로직/🟡 작업_진행중/02_AI_안티그래비티_업무_도입/[MAIL] BOM 검증-로직 작성 검증 명세 중앙화 안내.md",
     "🧪 수배로직/🟡 작업_진행중/02_AI_안티그래비티_업무_도입/AI 도입 PT 대본.md",
     "🧪 수배로직/수배-PID/B124B - CWT SUSPEN SHEAVE/EL_PB124B.md",
     "CAL_NEX_PLANB_ECSL.md",
-    "🧪 수배로직/수배-PID/B182A01 - GUIDE RAIL/B182A01-GUIDE RAIL.md",
     "🧪 수배로직/수배-PID/CAL-로직/CAL_B182A01_RAIL.md",
-    "🧪 수배로직/수배-PID/B182A01 - GUIDE RAIL/GUIDE RAIL 특이사항.md",
-    "🧪 수배로직/수배-PID/B120B03 - BALANCE WEIGHT/EL_PB120B03 - 로직 분석.md",
-    "🧪 수배로직/🟡 작업_진행중/엘베_업무지식/CRM 관련 정보.md",
     "🧪 수배로직/수배-PID/CAL-로직/CAL_ETS_SPD1.md",
     "기계공학_엘베/용어/ETS (Emergency Terminal Stopping device).md",
     "🧪 수배로직/수배-PID/B121B - TOP BEAM/EL_PB121B - TOP BEAM.md",
     "🧪 수배로직/수배-PID/B121B - TOP BEAM/B121B99 - TOP BEAM CONNECTOR.md",
     "🧪 수배로직/수배-PID/B121B99 - TOP BEAM/B121B99 - TOP BEAM.md",
     "🧪 수배로직/수배-PID/B121B99 - TOP BEAM",
-    "🧪 수배로직/수배-PID/B121A02 - SAFETY GUARD/AA_FRAME의 용도.md",
-    "🧪 수배로직/🟡 작업_진행중/05_직무_COP/2026-BOM이상감지/08. 발표 대본.md",
-    "🧪 수배로직/🟡 작업_진행중/엘베_업무지식/PLM ECO 결재 시 검증 로직.md",
-    "🧪 수배로직/🟡 작업_진행중/엘베_업무지식/BOM 수배율 프로세스.md",
-    "🧪 수배로직/🟡 작업_진행중/엘베_업무지식/전산화 작업 Knowledge.md",
-    "🧪 수배로직/수배-PID/B126A01 - CAR GUIDE SHOE.md",
-    "🧪 수배로직/수배-PID/B182E01 - RAIL BRACKET/EL_PB182E01 - RAIL BRACKET.md",
-    "🧪 수배로직/수배-PID/B182E01 - RAIL BRACKET/RAIL BRACKET 이미지.md",
-    "🧪 수배로직/수배-PID/레이아웃 참조.md",
     "image/Pasted image 20261129145045.png",
     "image/Pasted image 20261129145028.png",
     "image/Pasted image 20261129144934.png",
@@ -286,7 +287,6 @@
     "image/밸런스웨이트_용어정리.html",
     "image/Pasted image 20261122204717.png",
     "image/Pasted image 20261122204626.png",
-    "image/Pasted image 20261122204623.png",
     "image/3상 유도전동기 1.html",
     "image/3상 유도전동기.html",
     "image/elevator_rope_overbalance_study.html"
