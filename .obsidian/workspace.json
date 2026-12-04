@@ -69,12 +69,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "🧪 수배로직/🟡 작업_진행중/01_로직업무/과제 업무 절차.md",
+                "file": "🧪 수배로직/수배-PID/E331C05-DOOR SHOE.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "과제 업무 절차"
+              "title": "E331C05-DOOR SHOE"
             }
           }
         ],
@@ -112,7 +112,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "103C",
+                "query": "33100129",
                 "matchingCase": true,
                 "explainSearch": false,
                 "collapseAll": true,
@@ -136,7 +136,8 @@
               "title": "Bookmarks"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -204,7 +205,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "🧪 수배로직/🟡 작업_진행중/01_로직업무/과제 업무 절차.md",
+                "file": "🧪 수배로직/수배-PID/E331C05-DOOR SHOE.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -228,7 +229,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 265.5
+    "width": 402.5
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -244,49 +245,49 @@
   },
   "active": "cefe4bde34dc73f7",
   "lastOpenFiles": [
-    "🧪 수배로직/수배-PID/B182A01 - GUIDE RAIL/B182A01-GUIDE RAIL.md",
-    "🧪 수배로직/수배-PID/B182A01 - GUIDE RAIL/GUIDE RAIL 특이사항.md",
+    "🧪 수배로직/수배-PID/A200A01 - ENCODER/EL_PA200A01 - ENCODER.md",
     "🧪 수배로직/수배-PID/A103C - ISOLATION_PAD/EL_PA103C - ISOLATION PAD.md",
-    "image/Pasted image 20261203133454.png",
-    "🧪 수배로직/🟡 작업_진행중/01_로직업무/ITSR 요청할 건 정리.md",
-    "🧪 수배로직/🟡 작업_진행중/01_로직업무/(2026.12.01) 차세대고속 MRL 180mpm.md",
-    "🧪 수배로직/💻 개발/로직에디터 변환.md",
-    "🧪 수배로직/🟡 작업_진행중/03_내가개발한_시스템_정리/AI - 04773.md",
-    "🧪 수배로직/🟡 작업_진행중/03_내가개발한_시스템_정리/화면 UI 및 기능 함수 정리.md",
-    "🧪 수배로직/🟡 작업_진행중/03_내가개발한_시스템_정리/문의 건.md",
-    "🧪 수배로직/수배-PID/B120B03 - BALANCE WEIGHT/EL_PB120B03 - 로직 분석.md",
-    "🧪 수배로직/🟡 작업_진행중/05_직무_COP/2026-BOM이상감지/08. 발표 대본.md",
-    "🧪 수배로직/수배-PID/B121A02 - SAFETY GUARD/AA_FRAME의 용도.md",
-    "기계공학_엘베/CAR/RAIL LINEAR (레일 라이너).md",
-    "🧪 수배로직/🟡 작업_진행중/엘베_업무지식/CRM 관련 정보.md",
-    "🧪 수배로직/🟡 작업_진행중/01_로직업무/2027. DX Job Description.md",
-    "🧪 수배로직/🟡 작업_진행중/02_AI_안티그래비티_업무_도입/플러그인.md",
-    "🧪 수배로직/🟡 작업_진행중/02_AI_안티그래비티_업무_도입/[MAIL] BOM 검증-로직 작성 검증 명세 중앙화 안내.md",
-    "🧪 수배로직/🟡 작업_진행중/02_AI_안티그래비티_업무_도입/AI 도입 PT 대본.md",
-    "🧪 수배로직/수배-PID/B124B - CWT SUSPEN SHEAVE/EL_PB124B.md",
-    "CAL_NEX_PLANB_ECSL.md",
-    "🧪 수배로직/수배-PID/CAL-로직/CAL_B182A01_RAIL.md",
-    "🧪 수배로직/수배-PID/CAL-로직/CAL_ETS_SPD1.md",
-    "기계공학_엘베/용어/ETS (Emergency Terminal Stopping device).md",
+    "🧪 수배로직/수배-PID/A103B02-HITCH_BEAM/EL_PA103B02.md",
+    "🧪 수배로직/수배-PID/A115A - GOVERNER/Governer 용도.md",
+    "🧪 수배로직/수배-PID/A103A - MACHINE FOUNDATION/A103A - MC FOUNDATION.md",
+    "🧪 수배로직/수배-PID/A103A - MACHINE FOUNDATION/MC ROOM STEP.md",
+    "🧪 수배로직/수배-PID/A103A - MACHINE FOUNDATION/A103A - MACHINE FOUNDATION (MC FOUNDATION).md",
+    "🧪 수배로직/수배-PID/E331C05-DOOR SHOE.md",
+    "image/Pasted image 20261204145214.png",
+    "image/Pasted image 20261204145151.png",
+    "🧪 수배로직/수배-PID/B182A01 - GUIDE RAIL/B182A01-GUIDE RAIL.md",
+    "image/Pasted image 20261204145105.png",
+    "image/Pasted image 20261204145047.png",
+    "image/Pasted image 20261204145044.png",
+    "image/Pasted image 20261204145032.png",
+    "image/Pasted image 20261204145024.png",
+    "🧪 수배로직/🟡 작업_진행중/IT_관련_개발건/영업사양 분석을 위한 추출 쿼리.md",
+    "🧪 수배로직/수배-PID/B126B01 - WOOD GUIDE SHOE.md",
+    "image/Pasted image 20261204103324.png",
+    "🧪 수배로직/수배-PID/B126A99 - GUIDE SHOE COMPONENT.md",
+    "🧪 수배로직/수배-PID/CAL-로직/CAL_CWT_SHOE_TYPE (CWT측 GUIDE SHOE TYPE).md",
     "🧪 수배로직/수배-PID/B121B - TOP BEAM/EL_PB121B - TOP BEAM.md",
-    "🧪 수배로직/수배-PID/B121B - TOP BEAM/B121B99 - TOP BEAM CONNECTOR.md",
-    "🧪 수배로직/수배-PID/B121B99 - TOP BEAM/B121B99 - TOP BEAM.md",
+    "기계공학_엘베/CAR/GUIDE SHOE ADAPTOR.md",
+    "기계공학_엘베/CAR/RAIL LINEAR (레일 라이너).md",
+    "VAULT-PLM/MLB/00. 업무절차.md",
+    "VAULT-PLM/MLB/이슈 모음집.md",
+    "VAULT-PLM/MLB/자재번호.md",
+    "VAULT-PLM/MLB/중국 자재번호 규칙.md",
+    "VAULT-PLM/PLM-함수/종속사양 산출 버튼.md",
+    "VAULT-PLM/Query-정리/법인/법인_로직이관 관련 QUERY.md",
+    "VAULT-PLM/Query-정리/공용DB/PLM에 공통DB에 있는 테이블 정리.md",
+    "VAULT-PLM/Query-정리/도면 조회.md",
+    "VAULT-PLM/데이터브릭스/테이블 정보.md",
+    "🧪 수배로직/🟡 작업_진행중/박코치.md",
+    "image/Pasted image 20261203133454.png",
     "🧪 수배로직/수배-PID/B121B99 - TOP BEAM",
     "image/Pasted image 20261129145045.png",
-    "image/Pasted image 20261129145028.png",
-    "image/Pasted image 20261129144934.png",
     "image/EL_PB120B03_분석보고서.html",
-    "image/Pasted image 20261128091121.png",
-    "image/Pasted image 20261128091105.png",
     "기계공학_엘베/승강장",
     "image/ETS_정의.html",
-    "image/Pasted image 20261123164631.png",
-    "image/Pasted image 20261123164616.png",
     "image/02.승강기설계_완벽정리_가이드_완성본.html",
     "image/승강기설계_핵심_요약_및_시험대비_가이드.html",
     "image/밸런스웨이트_용어정리.html",
-    "image/Pasted image 20261122204717.png",
-    "image/Pasted image 20261122204626.png",
     "image/3상 유도전동기 1.html",
     "image/3상 유도전동기.html",
     "image/elevator_rope_overbalance_study.html"
