@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "🧪 수배로직/수배-PID/B121A02 - SAFETY GUARD/AA_FRAME의 용도.md",
+                "file": "🧪 수배로직/🟡 작업_진행중/03_내가개발한_시스템_정리/화면 UI 및 기능 함수 정리.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "AA_FRAME의 용도"
+              "title": "화면 UI 및 기능 함수 정리"
             }
           },
           {
@@ -77,8 +77,7 @@
               "title": "E331C05-DOOR SHOE"
             }
           }
-        ],
-        "currentTab": 4
+        ]
       }
     ],
     "direction": "vertical"
@@ -136,8 +135,7 @@
               "title": "Bookmarks"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -205,7 +203,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "🧪 수배로직/수배-PID/E331C05-DOOR SHOE.md",
+                "file": "🧪 수배로직/🟡 작업_진행중/03_내가개발한_시스템_정리/화면 UI 및 기능 함수 정리.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -243,8 +241,11 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "cefe4bde34dc73f7",
+  "active": "1d1386bb0c0cdae1",
   "lastOpenFiles": [
+    "image/Pasted image 20261205122622.png",
+    "🧪 수배로직/수배-PID/B121A02 - SAFETY GUARD/AA_FRAME의 용도.md",
+    "🧪 수배로직/수배-PID/E331C05-DOOR SHOE.md",
     "🧪 수배로직/수배-PID/A200A01 - ENCODER/EL_PA200A01 - ENCODER.md",
     "🧪 수배로직/수배-PID/A103C - ISOLATION_PAD/EL_PA103C - ISOLATION PAD.md",
     "🧪 수배로직/수배-PID/A103B02-HITCH_BEAM/EL_PA103B02.md",
@@ -252,7 +253,6 @@
     "🧪 수배로직/수배-PID/A103A - MACHINE FOUNDATION/A103A - MC FOUNDATION.md",
     "🧪 수배로직/수배-PID/A103A - MACHINE FOUNDATION/MC ROOM STEP.md",
     "🧪 수배로직/수배-PID/A103A - MACHINE FOUNDATION/A103A - MACHINE FOUNDATION (MC FOUNDATION).md",
-    "🧪 수배로직/수배-PID/E331C05-DOOR SHOE.md",
     "image/Pasted image 20261204145214.png",
     "image/Pasted image 20261204145151.png",
     "🧪 수배로직/수배-PID/B182A01 - GUIDE RAIL/B182A01-GUIDE RAIL.md",
@@ -277,8 +277,6 @@
     "VAULT-PLM/Query-정리/법인/법인_로직이관 관련 QUERY.md",
     "VAULT-PLM/Query-정리/공용DB/PLM에 공통DB에 있는 테이블 정리.md",
     "VAULT-PLM/Query-정리/도면 조회.md",
-    "VAULT-PLM/데이터브릭스/테이블 정보.md",
-    "🧪 수배로직/🟡 작업_진행중/박코치.md",
     "image/Pasted image 20261203133454.png",
     "🧪 수배로직/수배-PID/B121B99 - TOP BEAM",
     "image/Pasted image 20261129145045.png",

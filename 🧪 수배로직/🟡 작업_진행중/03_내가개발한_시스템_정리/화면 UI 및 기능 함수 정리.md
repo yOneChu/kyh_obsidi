@@ -25,3 +25,8 @@
 /mlb/codeListView
 
 ```
+
+자재 연관수량분석
+```
+/dash/searchPartRelation
+```
