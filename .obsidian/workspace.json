@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "🧪 수배로직/🟡 작업_진행중/엘베_업무지식/건설 용어.md",
+                "file": "🧪 수배로직/🟡 작업_진행중/✅ 엘리베이터-영업사양/(2026.12.10) 영업사양.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "건설 용어"
+              "title": "(2026.12.10) 영업사양"
             }
           },
           {
@@ -69,12 +69,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "🧪 수배로직/수배-PID/E331C05-DOOR SHOE.md",
+                "file": "🧪 수배로직/수배-PID/B121A02 - SAFETY GUARD/CAL_SAFETY_GUARD_TYPE (난간대 타입).md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "E331C05-DOOR SHOE"
+              "title": "CAL_SAFETY_GUARD_TYPE (난간대 타입)"
             }
           }
         ]
@@ -111,7 +111,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "Y호기",
+                "query": "SAFETY GUARD",
                 "matchingCase": true,
                 "explainSearch": false,
                 "collapseAll": true,
@@ -203,7 +203,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "🧪 수배로직/🟡 작업_진행중/엘베_업무지식/건설 용어.md",
+                "file": "🧪 수배로직/🟡 작업_진행중/✅ 엘리베이터-영업사양/(2026.12.10) 영업사양.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -243,8 +243,23 @@
   },
   "active": "1d1386bb0c0cdae1",
   "lastOpenFiles": [
-    "🧪 수배로직/🟡 작업_진행중/엘베_업무지식/02. SUBWEIGHT 전산화.md",
+    "🧪 수배로직/🟡 작업_진행중/✅ 엘리베이터-영업사양/(2026.12.9) 영업사양.md",
+    "🧪 수배로직/🟡 작업_진행중/✅ 엘리베이터-영업사양/(2026.12.10) 영업사양.md",
+    "🧪 수배로직/수배-PID/B121A02 - SAFETY GUARD/CAL_SAFETY_GUARD_TYPE (난간대 타입).md",
+    "🧪 수배로직/🟡 작업_진행중/02_AI_안티그래비티_업무_도입/플러그인.md",
+    "🧪 수배로직/🟡 작업_진행중/03_내가개발한_시스템_정리/화면 UI 및 기능 함수 정리.md",
+    "🧪 수배로직/🟡 작업_진행중/✅ 엘리베이터-영업사양",
+    "🧪 수배로직/🟡 작업_진행중/03_내가개발한_시스템_정리/AI - 04773.md",
+    "기계공학_엘베/02_기계공학/아이너트 (Eye Nut).md",
+    "기계공학_엘베/01_승강기개론/승강기설계 요약.md",
+    "기계공학_엘베/01_승강기개론/엘리베이터 구조 사진.md",
+    "🧪 수배로직/수배-PID/E331C05-DOOR SHOE.md",
+    "🧪 수배로직/수배-PID/B182A01 - GUIDE RAIL/B182A01-GUIDE RAIL.md",
+    "🧪 수배로직/수배-PID/B182A01 - GUIDE RAIL/GUIDE RAIL 특이사항.md",
+    "기계공학_엘베/01_승강기개론/3상 유도 전동기.md",
+    "🧪 수배로직/수배-PID/E321A - CEILING ASSY/E321A - CEILING ASSY_정보.md",
     "🧪 수배로직/🟡 작업_진행중/엘베_업무지식/건설 용어.md",
+    "🧪 수배로직/🟡 작업_진행중/엘베_업무지식/02. SUBWEIGHT 전산화.md",
     "image/Pasted image 20261208164702.png",
     "🧪 수배로직/🟡 작업_진행중/엘베_업무지식/기계 용어.md",
     "🧪 수배로직/🟡 작업_진행중/엘베_업무지식/업무 Knowledge.md",
@@ -257,36 +272,22 @@
     "🧪 수배로직/🟡 작업_진행중/01_로직업무/신규 블럭 추가 시 업무.md",
     "🧪 수배로직/🟡 작업_진행중/01_로직업무/과제 업무 절차.md",
     "Study/EngLish/영어기사/(2026.12.07) ㅇㄹ.md",
-    "🧪 수배로직/수배-PID/E331C05-DOOR SHOE.md",
-    "🧪 수배로직/🟡 작업_진행중/03_내가개발한_시스템_정리/화면 UI 및 기능 함수 정리.md",
     "Study/EngLish/영어기사",
     "Study/EngLish",
     "Study",
     "image/Pasted image 20261205122622.png",
-    "🧪 수배로직/수배-PID/B121A02 - SAFETY GUARD/AA_FRAME의 용도.md",
-    "🧪 수배로직/수배-PID/A200A01 - ENCODER/EL_PA200A01 - ENCODER.md",
-    "🧪 수배로직/수배-PID/A103C - ISOLATION_PAD/EL_PA103C - ISOLATION PAD.md",
-    "🧪 수배로직/수배-PID/A103B02-HITCH_BEAM/EL_PA103B02.md",
-    "🧪 수배로직/수배-PID/A115A - GOVERNER/Governer 용도.md",
-    "🧪 수배로직/수배-PID/A103A - MACHINE FOUNDATION/A103A - MC FOUNDATION.md",
-    "🧪 수배로직/수배-PID/A103A - MACHINE FOUNDATION/MC ROOM STEP.md",
-    "🧪 수배로직/수배-PID/A103A - MACHINE FOUNDATION/A103A - MACHINE FOUNDATION (MC FOUNDATION).md",
     "image/Pasted image 20261204145214.png",
     "image/Pasted image 20261204145151.png",
-    "🧪 수배로직/수배-PID/B182A01 - GUIDE RAIL/B182A01-GUIDE RAIL.md",
     "image/Pasted image 20261204145105.png",
     "image/Pasted image 20261204145047.png",
     "image/Pasted image 20261204145044.png",
     "image/Pasted image 20261204145032.png",
     "image/Pasted image 20261204145024.png",
-    "🧪 수배로직/🟡 작업_진행중/IT_관련_개발건/영업사양 분석을 위한 추출 쿼리.md",
-    "🧪 수배로직/수배-PID/B126B01 - WOOD GUIDE SHOE.md",
     "🧪 수배로직/수배-PID/B121B99 - TOP BEAM",
     "image/EL_PB120B03_분석보고서.html",
     "기계공학_엘베/승강장",
     "image/ETS_정의.html",
     "image/02.승강기설계_완벽정리_가이드_완성본.html",
-    "image/승강기설계_핵심_요약_및_시험대비_가이드.html",
-    "image/밸런스웨이트_용어정리.html"
+    "image/승강기설계_핵심_요약_및_시험대비_가이드.html"
   ]
 }
