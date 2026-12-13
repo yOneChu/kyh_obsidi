@@ -6,6 +6,9 @@
 
 
 
+## 참고 사항
+- DG305랑 DG310 차이점은 시브 직경 차이이다.
+
 
 ## 연계자재
 - GOV 텐션시브는 REMOTE CONTROLLER, CABLE ASSY 연결 된다.
