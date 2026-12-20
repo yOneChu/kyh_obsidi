@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "🧪 수배로직/🟡 작업_진행중/✅ 엘리베이터-영업사양/(2026.12.10) 영업사양.md",
+                "file": "Study/EngLish/귀트영/2026.05.01.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "(2026.12.10) 영업사양"
+              "title": "2026.05.01"
             }
           },
           {
@@ -41,15 +41,16 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "🧪 수배로직/🟡 작업_진행중/✅ 엘리베이터-영업사양/(2026.12.15) 시스템 사양.md",
+                "file": "Study/EngLish/귀트영/2026.05.01.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "(2026.12.15) 시스템 사양"
+              "title": "2026.05.01"
             }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -83,7 +84,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "사다리",
+                "query": "DG305",
                 "matchingCase": true,
                 "explainSearch": false,
                 "collapseAll": true,
@@ -175,7 +176,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "🧪 수배로직/🟡 작업_진행중/✅ 엘리베이터-영업사양/(2026.12.10) 영업사양.md",
+                "file": "Study/EngLish/귀트영/2026.05.01.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -213,52 +214,52 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "1d1386bb0c0cdae1",
+  "active": "28387b83f56e4279",
   "lastOpenFiles": [
-    "🧪 수배로직/수배-PID/LADDER 정리/01-1. E322B12 - INTERNAL LADDER (카내사다리).md",
+    "Study/EngLish/HOLE/HOLE(5).md",
+    "image/holes_chapter5_study.html",
     "🧪 수배로직/🟡 작업_진행중/✅ 엘리베이터-영업사양/(2026.12.15) 시스템 사양.md",
+    "Study/EngLish/HOLE",
+    "Study/EngLish/귀트영/2026.05.01.md",
+    "🧪 수배로직/🟡 작업_진행중/01_✍️_로직업무/Dual Switch Gov/DUAL Switch Gov.md",
+    "Study/EngLish/귀트영",
+    "image/Pasted image 20261219111624.png",
+    "image/Pasted image 20261219111616.png",
+    "image/Pasted image 20261219111606.png",
+    "image/Pasted image 20261219111541.png",
+    "🧪 수배로직/🟡 작업_진행중/01_✍️_로직업무/Dual Switch Gov",
+    "image/Pasted image 20261219111458.png",
+    "🧪 수배로직/🟡 작업_진행중/01_✍️_로직업무/ITSR 요청할 건 정리.md",
+    "🧪 수배로직/🟡 작업_진행중/01_✍️_로직업무/과제 업무 절차.md",
+    "🧪 수배로직/🟡 작업_진행중/01_✍️_로직업무/신규 블럭 추가 시 업무.md",
+    "🧪 수배로직/🟡 작업_진행중/01_✍️_로직업무/(2026.12.01) 차세대고속 MRL 180mpm.md",
+    "🧪 수배로직/수배-PID/A116A - GOV TENSION SHEAVE/A116A - GOV TENSION SHEAVE.md",
+    "🧪 수배로직/수배-PID/B181B - SUBWEIGHT/EL_PB181B-SUBWEIGHT.md",
+    "image/Pasted image 20261218195707.png",
+    "image/Pasted image 20261218195704.png",
+    "🧪 수배로직/수배-PID/B181A - CWT FRAME/EL_PB181B.md",
+    "🧪 수배로직/수배-PID/B181B - SUBWEIGHT/PICK_B181B_KC01.md",
+    "🧪 수배로직/수배-PID(SHIP)/SH_B181B_SUBWEIGHT/SH_B181B.md",
+    "🧪 수배로직/수배-PID/B181B - SUBWEIGHT/PICK_B181B_SU.md",
+    "🧪 수배로직/수배-PID/B181B - SUBWEIGHT/PICK_B181B_NEX.md",
+    "🧪 수배로직/🟡 작업_진행중/엘베_업무지식/02. SUBWEIGHT 전산화.md",
+    "VAULT-PLM/PLM-함수/종속사양 산출 버튼.md",
+    "🧪 수배로직/수배-PID/LADDER 정리/01-1. E322B12 - INTERNAL LADDER (카내사다리).md",
+    "🧪 수배로직/수배-PID/E321A - CEILING ASSY/E321A - CEILING ASSY_정보.md",
+    "🧪 수배로직/수배-PID/E321A - CEILING ASSY/E321A - 천장 관련 도면.md",
+    "🧪 수배로직/수배-PID/E321A - CEILING ASSY/E321A - CEILING 천장 이미지.md",
+    "🧪 수배로직/옵시디언 작동 및 설정.md",
+    "image/Pasted image 20261217204035.png",
+    "🧪 수배로직/🟡 작업_진행중/✅ 엘리베이터-영업사양/(2026.12.9) 영업사양.md",
     "🧪 수배로직/🟡 작업_진행중/✅ 엘리베이터-영업사양/(2026.12.10) 영업사양.md",
     "🧪 수배로직/수배-PID/B182E01 - RAIL BRACKET/흡진 RAIL BRACKET.md",
     "image/Pasted image 20261215224511.png",
-    "🧪 수배로직/수배-PID/LADDER 정리/01-0. 카내 사다리 (E322B12).md",
-    "🧪 수배로직/수배-PID/LADDER 정리/04. B189D - 카 외부 사다리.md",
-    "🧪 수배로직/🟡 작업_진행중/✅ 엘리베이터-영업사양/(2026.12.9) 영업사양.md",
-    "🧪 수배로직/🟡 작업_진행중/IT_관련_개발건/영업사양 분석을 위한 추출 쿼리.md",
-    "🧪 수배로직/수배-PID/LADDER 정리/03. B189C01 - PIT LADDER 이미지.md",
-    "🧪 수배로직/수배-PID/LADDER 정리/03-1. B189C01 - 승강로(피트) 사다리 (PIT LADDER).md",
-    "기계공학_엘베/용어/기계 W1 이란.md",
-    "🧪 수배로직/수배-PID/B182A01 - GUIDE RAIL/B182A01-GUIDE RAIL.md",
-    "🧪 수배로직/수배-PID/B121A02 - SAFETY GUARD/CAL_SAFETY_GUARD_TYPE (난간대 타입).md",
-    "🧪 수배로직/수배-PID/B182E01 - RAIL BRACKET/EL_PB182E01 - RAIL BRACKET.md",
-    "🧪 수배로직/수배-PID/B182E01 - RAIL BRACKET/RAIL BRACKET 이미지.md",
-    "🧪 수배로직/수배-PID/B182E01 - RAIL BRACKET/RAIL 배열 ARRANGEMENT TYPE 3.md",
-    "🧪 수배로직/수배-PID/B182D01 - RAIL LINER.md",
-    "기계공학_엘베/CAR/RAIL LINEAR (레일 라이너).md",
     "image/Pasted image 20261213222539.png",
-    "image/Pasted image 20261213222511.png",
-    "image/Pasted image 20261213222436.png",
-    "image/Pasted image 20261213222319.png",
-    "🧪 수배로직/🟡 작업_진행중/01_✍️_로직업무/신규 블럭 추가 시 업무.md",
-    "🧪 수배로직/⚪ 추후작업/이모지 모음.md",
-    "🧪 수배로직/🟡 작업_진행중/03_🚀_내가개발한_시스템_정리/로그인_기능.md",
-    "🧪 수배로직/수배-PID/A116A - GOV TENSION SHEAVE/A116A - GOV TENSION SHEAVE.md",
-    "🧪 수배로직/🟡 작업_진행중/01_✍️_로직업무/DUAL SW.md",
-    "🧪 수배로직/🟡 작업_진행중/01_✍️_로직업무/(2026.12.01) 차세대고속 MRL 180mpm.md",
-    "기계공학_엘베/CAR/CAR STOPPING DEVICE.md",
     "🧪 수배로직/🟡 작업_진행중/✅ 엘리베이터-영업사양",
-    "image/Pasted image 20261208164702.png",
-    "image/Pasted image 20261208144421.png",
     "Study/EngLish/영어기사",
     "Study/EngLish",
     "Study",
-    "image/Pasted image 20261205122622.png",
-    "image/Pasted image 20261204145214.png",
-    "image/Pasted image 20261204145151.png",
     "🧪 수배로직/수배-PID/B121B99 - TOP BEAM",
-    "image/EL_PB120B03_분석보고서.html",
-    "기계공학_엘베/승강장",
-    "image/ETS_정의.html",
-    "image/02.승강기설계_완벽정리_가이드_완성본.html",
-    "image/승강기설계_핵심_요약_및_시험대비_가이드.html"
+    "image/EL_PB120B03_분석보고서.html"
   ]
 }

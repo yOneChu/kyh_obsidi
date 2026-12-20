@@ -12,8 +12,8 @@ OFFSET-WEIGHT가 뭐지?
 - 역절감범위(NEX MR, NEX MRL, LUXEN)
 ```
 
-
-
+- 2026.12.18
+![[Pasted image 20261218195707.png]]
 
 ## 참고 내용
 ---
