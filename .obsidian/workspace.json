@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "🧪 수배로직/🟡 작업_진행중/01_✍️_로직업무 가이드/PLM BOM 정합성 프로세스.md",
+                "file": "🧪 수배로직/수배-PID/BUFFER/런 바이(RUN BY) 기준.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "PLM BOM 정합성 프로세스"
+              "title": "런 바이(RUN BY) 기준"
             }
           },
           {
@@ -48,8 +48,23 @@
               "icon": "lucide-file",
               "title": "A116A - GOV TENSION SHEAVE"
             }
+          },
+          {
+            "id": "ddb94f33f19523e6",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "🧪 수배로직/수배-PID/B182E01 - RAIL BRACKET/EL_PB182E01 - RAIL BRACKET.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "EL_PB182E01 - RAIL BRACKET"
+            }
           }
-        ]
+        ],
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -83,7 +98,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "DG305",
+                "query": "RAIL BRACKET",
                 "matchingCase": true,
                 "explainSearch": false,
                 "collapseAll": true,
@@ -175,7 +190,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "🧪 수배로직/🟡 작업_진행중/01_✍️_로직업무 가이드/PLM BOM 정합성 프로세스.md",
+                "file": "🧪 수배로직/수배-PID/B182E01 - RAIL BRACKET/EL_PB182E01 - RAIL BRACKET.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -213,36 +228,37 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "1d1386bb0c0cdae1",
+  "active": "ddb94f33f19523e6",
   "lastOpenFiles": [
+    "image/Pasted image 20261222123221.png",
+    "🧪 수배로직/수배-PID/B182E01 - RAIL BRACKET/RAIL 배열 ARRANGEMENT TYPE 3.md",
+    "🧪 수배로직/수배-PID/B182E01 - RAIL BRACKET/RAIL BRACKET 이미지.md",
+    "🧪 수배로직/수배-PID/B182E01 - RAIL BRACKET/흡진 RAIL BRACKET.md",
+    "🧪 수배로직/수배-PID/B182A01 - GUIDE RAIL/GUIDE RAIL 특이사항.md",
+    "🧪 수배로직/🟡 작업_진행중/06_PLM_DB_API_명세서/비표준사양 DB 정의서.md",
+    "🧪 수배로직/🟡 작업_진행중/IT_관련_개발건/영업사양 분석을 위한 추출 쿼리.md",
+    "🧪 수배로직/수배-PID/BUFFER/런 바이(RUN BY) 기준.md",
+    "🧪 수배로직/🟡 작업_진행중/✅ 엘리베이터-영업사양/(2026.12.10) 영업사양.md",
+    "🧪 수배로직/🟡 작업_진행중/🌈 하고있는일-ING.md",
+    "🧪 수배로직/📌 프로젝트/(2026.12) 차세대고속 MRL 180mpm/(2026.12.01) 차세대고속 MRL 180mpm.md",
+    "🧪 수배로직/🟡 작업_진행중/✅ 엘리베이터-영업사양/(2026.12.9) 영업사양.md",
+    "Study/EngLish/HOLE/HOLE(5).md",
+    "기계공학_엘베/용어/SEISMIC ZONE (US).md",
+    "🧪 수배로직/수배-PID/LADDER 정리/03-1. B189C01 - 승강로(피트) 사다리 (PIT LADDER).md",
+    "🧪 수배로직/수배-PID/CAL-로직/CAL_WBSS_SUB_LT.md",
+    "🧪 수배로직/수배-PID/레이아웃 참조.md",
+    "🧪 수배로직/수배-PID/로직 참고사항.md",
+    "🧪 수배로직/수배-PID/AUTO_로직 도는 순서.md",
+    "🧪 수배로직/수배-PID/B121A04 - BRACE ROD.md",
+    "🧪 수배로직/수배-PID/B181A - CWT FRAME.md",
+    "🧪 수배로직/수배-PID/B181B - SUBWEIGHT/PICK_B181A_LUXEN_G.md",
+    "🧪 수배로직/수배-PID/B181B - SUBWEIGHT/PICK_B181B_NEX.md",
+    "🧪 수배로직/수배-PID/LADDER 정리/02-0. B189C01 - 비상용 승강로,PIT 사다리.md",
+    "🧪 수배로직/수배-PID/LADDER 정리/02-1. B189C01 - 비상용 승강로,PIT 사다리.md",
+    "VAULT-PLM/프로젝트_개발/03. 로직 특성값 뷰어.md",
     "image/Pasted image 20261221132110.png",
     "image/Pasted image 20261221132101.png",
-    "🧪 수배로직/📌 프로젝트/(2026.12) Dual Switch Gov/DUAL Switch Gov.md",
-    "🧪 수배로직/🟡 작업_진행중/01_✍️_로직업무 가이드/PLM BOM 정합성 프로세스.md",
-    "🧪 수배로직/📌 프로젝트/COMPEN CHAIN 관리-김선태,최진영.md",
-    "🧪 수배로직/📌 프로젝트/(2026.12) 차세대고속 MRL 180mpm/(2026.12.01) 차세대고속 MRL 180mpm.md",
-    "Study/EngLish/귀트영/2026.05.01.md",
-    "🧪 수배로직/수배-PID/A116A - GOV TENSION SHEAVE/A116A - GOV TENSION SHEAVE.md",
     "🧪 수배로직/📌 프로젝트/(2026.12) 차세대고속 MRL 180mpm",
-    "🧪 수배로직/🟡 작업_진행중/01_✍️_로직업무 가이드/ITSR 요청할 건 정리.md",
-    "🧪 수배로직/⚪ 추후작업/이모지 모음.md",
-    "🧪 수배로직/🟡 작업_진행중/01. 북미전산화/01_북미 수출형 전산화.md",
-    "🧪 수배로직/🟡 작업_진행중/02_AI_안티그래비티_업무_도입/플러그인.md",
-    "🧪 수배로직/🟡 작업_진행중/03_🚀_내가개발한_시스템_정리/AI - 04773.md",
-    "🧪 수배로직/🟡 작업_진행중/03_🚀_내가개발한_시스템_정리/화면 UI 및 기능 함수 정리.md",
-    "🧪 수배로직/🟡 작업_진행중/03_🚀_내가개발한_시스템_정리/문의 건.md",
-    "🧪 수배로직/🟡 작업_진행중/03_🚀_내가개발한_시스템_정리/로그인_기능.md",
-    "🧪 수배로직/🟡 작업_진행중/05_직무_COP/2027-데이터분석/엘리베이터 분석.md",
-    "🧪 수배로직/🟡 작업_진행중/AI_작업현황/DB-명세서 - 쿼리 및 정리.md",
-    "🧪 수배로직/🟡 작업_진행중/AI_작업현황/AI 에이전트 기반 설계 BOM 검증.md",
-    "🧪 수배로직/🟡 작업_진행중/AI_작업현황/자재현장 추적 (제출완료).md",
-    "🧪 수배로직/🟡 작업_진행중/AI_작업현황/수배 로직 PID 분석 에이전트(제출완료).md",
-    "🧪 수배로직/🟡 작업_진행중/08_기타_이슈/카 듀티.md",
-    "🧪 수배로직/🟡 작업_진행중/박코치.md",
-    "🧪 수배로직/🟡 작업_진행중/11_이클립스_사용법/01. 다른 브런치와 코드 비교하는 방법.md",
-    "🧪 수배로직/🟡 작업_진행중/⭐ PLAN-C/C14자리 부품 조회.md",
-    "🧪 수배로직/🟡 작업_진행중/⭐ PLAN-C/쿼리(C14자리).md",
-    "🧪 수배로직/🟡 작업_진행중/✅ 엘리베이터-영업사양/(2026.12.9) 영업사양.md",
     "image/holes_chapter5_study.html",
     "Study/EngLish/HOLE",
     "Study/EngLish/귀트영",
@@ -255,7 +271,6 @@
     "image/Pasted image 20261218195707.png",
     "image/Pasted image 20261218195704.png",
     "image/Pasted image 20261217204035.png",
-    "image/Pasted image 20261215224511.png",
     "🧪 수배로직/🟡 작업_진행중/✅ 엘리베이터-영업사양",
     "Study/EngLish/영어기사",
     "Study/EngLish",
