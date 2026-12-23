@@ -55,12 +55,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "🧪 수배로직/수배-PID/B182E01 - RAIL BRACKET/EL_PB182E01 - RAIL BRACKET.md",
+                "file": "🧪 수배로직/🟡 작업_진행중/⭐ PLAN-C/쿼리(C14자리).md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "EL_PB182E01 - RAIL BRACKET"
+              "title": "쿼리(C14자리)"
             }
           }
         ],
@@ -98,7 +98,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "RAIL BRACKET",
+                "query": "",
                 "matchingCase": true,
                 "explainSearch": false,
                 "collapseAll": true,
@@ -190,7 +190,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "🧪 수배로직/수배-PID/B182E01 - RAIL BRACKET/EL_PB182E01 - RAIL BRACKET.md",
+                "file": "🧪 수배로직/🟡 작업_진행중/⭐ PLAN-C/쿼리(C14자리).md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -230,9 +230,16 @@
   },
   "active": "ddb94f33f19523e6",
   "lastOpenFiles": [
-    "image/Pasted image 20261222123221.png",
+    "🧪 수배로직/🟡 작업_진행중/엘베_업무지식/팀-법카.md",
+    "🧪 수배로직/🟡 작업_진행중/IT_관련_개발건/데이터분석.md",
+    "🧪 수배로직/수배-PID/LADDER 정리/03-1. B189C01 - 승강로(피트) 사다리 (PIT LADDER).md",
+    "🧪 수배로직/🟡 작업_진행중/✅ 엘리베이터-영업사양/(2026.12.9) 영업사양.md",
+    "🧪 수배로직/📌 프로젝트/(2026.12)_NEX-G 550kg/프로젝트 배경.md",
     "🧪 수배로직/수배-PID/B182E01 - RAIL BRACKET/RAIL 배열 ARRANGEMENT TYPE 3.md",
+    "🧪 수배로직/📌 프로젝트/(2026.12)_NEX-G 550kg",
     "🧪 수배로직/수배-PID/B182E01 - RAIL BRACKET/RAIL BRACKET 이미지.md",
+    "🧪 수배로직/수배-PID/B182E01 - RAIL BRACKET/EL_PB182E01 - RAIL BRACKET.md",
+    "image/Pasted image 20261222123221.png",
     "🧪 수배로직/수배-PID/B182E01 - RAIL BRACKET/흡진 RAIL BRACKET.md",
     "🧪 수배로직/수배-PID/B182A01 - GUIDE RAIL/GUIDE RAIL 특이사항.md",
     "🧪 수배로직/🟡 작업_진행중/06_PLM_DB_API_명세서/비표준사양 DB 정의서.md",
@@ -241,10 +248,8 @@
     "🧪 수배로직/🟡 작업_진행중/✅ 엘리베이터-영업사양/(2026.12.10) 영업사양.md",
     "🧪 수배로직/🟡 작업_진행중/🌈 하고있는일-ING.md",
     "🧪 수배로직/📌 프로젝트/(2026.12) 차세대고속 MRL 180mpm/(2026.12.01) 차세대고속 MRL 180mpm.md",
-    "🧪 수배로직/🟡 작업_진행중/✅ 엘리베이터-영업사양/(2026.12.9) 영업사양.md",
     "Study/EngLish/HOLE/HOLE(5).md",
     "기계공학_엘베/용어/SEISMIC ZONE (US).md",
-    "🧪 수배로직/수배-PID/LADDER 정리/03-1. B189C01 - 승강로(피트) 사다리 (PIT LADDER).md",
     "🧪 수배로직/수배-PID/CAL-로직/CAL_WBSS_SUB_LT.md",
     "🧪 수배로직/수배-PID/레이아웃 참조.md",
     "🧪 수배로직/수배-PID/로직 참고사항.md",
@@ -253,9 +258,6 @@
     "🧪 수배로직/수배-PID/B181A - CWT FRAME.md",
     "🧪 수배로직/수배-PID/B181B - SUBWEIGHT/PICK_B181A_LUXEN_G.md",
     "🧪 수배로직/수배-PID/B181B - SUBWEIGHT/PICK_B181B_NEX.md",
-    "🧪 수배로직/수배-PID/LADDER 정리/02-0. B189C01 - 비상용 승강로,PIT 사다리.md",
-    "🧪 수배로직/수배-PID/LADDER 정리/02-1. B189C01 - 비상용 승강로,PIT 사다리.md",
-    "VAULT-PLM/프로젝트_개발/03. 로직 특성값 뷰어.md",
     "image/Pasted image 20261221132110.png",
     "image/Pasted image 20261221132101.png",
     "🧪 수배로직/📌 프로젝트/(2026.12) 차세대고속 MRL 180mpm",
@@ -270,11 +272,9 @@
     "image/Pasted image 20261219111458.png",
     "image/Pasted image 20261218195707.png",
     "image/Pasted image 20261218195704.png",
-    "image/Pasted image 20261217204035.png",
     "🧪 수배로직/🟡 작업_진행중/✅ 엘리베이터-영업사양",
     "Study/EngLish/영어기사",
     "Study/EngLish",
-    "Study",
-    "🧪 수배로직/수배-PID/B121B99 - TOP BEAM"
+    "Study"
   ]
 }
